@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Delay + Abrir Save - Matriz",
+  "Type": "Element",
+  "Id": "NhgA7hbuA0y9OloaNG7pUA",
+  "Reference": "aG69GtaHR0OMeCUvEnhzfQ/NhgA7hbuA0y9OloaNG7pUA",
+  "ParentRef": "aG69GtaHR0OMeCUvEnhzfQ/cgNhXy-QakKRwe9UpMwESw",
+  "Created": "2025-05-26T16:56:21.0448892Z",
+  "Updated": "2025-05-26T16:56:21.0448892Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

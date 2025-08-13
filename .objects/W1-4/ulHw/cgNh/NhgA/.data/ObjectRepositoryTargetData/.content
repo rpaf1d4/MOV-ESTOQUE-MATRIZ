@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="lAXZdBv6ikG_jIWnged7mQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="76c4f147-56a1-40cb-abf1-37999fcdc460" DesignTimeRectangle="680, 0, 161, 40" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;uia cls='MSTaskListWClass' name='Aplicativos em execução' /&gt;&lt;uia automationid='Microsoft.Office.EXCEL.EXE.15' name='Pasta1 - Excel - 1 executando o windows' role='botão' /&gt;" Guid="ed377114-1ead-4c6f-9fdf-2d0c83c2b81d" ScopeSelectorArgument="&lt;wnd app='explorer.exe' cls='Shell_TrayWnd' idx='*' /&gt;" SearchSteps="Selector" Version="V5" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <imageRef attrName="InformativeScreenshot" originalValue="d867998446e290a71fb399b7899b5056.png" xmlns="">0PdjeNANONEipKFC8O_okvA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
